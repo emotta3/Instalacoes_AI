@@ -1,0 +1,7 @@
+# O sandbox do pai também se aplica aos subagentes.
+sandbox_mode = "workspace-write"
+approval_policy = "on-request"
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 2
